@@ -1,4 +1,6 @@
-## Hi there 👋
+
+
+<img width="1274" height="228" alt="ascii-art-text" src="https://github.com/user-attachments/assets/a807b749-3081-4861-a546-a4965c700216" />
 
 <!--
 **jellybro99/jellybro99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
